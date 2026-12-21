@@ -7,18 +7,18 @@ Dashboard Streamlit para explorar contratações públicas do Compras.gov.br. O 
 ### Visualizar em uma janela anônima
 
 1. Abra uma janela anônima/privada no navegador. Nela, você começa sem estar conectado ao Streamlit.
-2. Acesse [Streamlit Community Cloud](https://share.streamlit.io/) e clique em **Sign in**. Entre com sua conta Streamlit usando o método de autenticação apresentado na tela.
-3. Depois do login, cole o [link direto do painel](https://dashboard-contratacoes-fsqtqgopedf82ljwcdctha.streamlit.app/) na barra de endereço e pressione **Enter**.
-4. Se o painel não aparecer na lista **My apps**, abra-o pelo link direto acima. Essa lista pode mostrar apenas apps que sua conta administra; isso não impede o acesso a este app público.
+2. Acesse [Streamlit Community Cloud](https://share.streamlit.io/), clique em **Sign in** e entre ou crie uma conta usando uma das opções de autenticação exibidas.
+3. Depois do login, cole o [link direto do painel](https://dashboard-contratacoes-public-9rjjsobrkfkez4iwi9e6gw.streamlit.app/) na barra de endereço e pressione **Enter**.
+4. Se o painel não aparecer na lista **My apps**, abra-o pelo link direto acima. Essa lista pode mostrar apenas apps que sua conta administra; isso não impede o acesso ao app público.
 5. Na barra lateral **Filtros**, escolha o período de publicação. Você também pode informar uma UF (deixe em branco para incluir todas), códigos de modalidade separados por vírgula, o limite de compras e o tamanho das páginas consultadas na API.
 6. Se quiser, mantenha marcada a opção de validar uma amostra no endpoint 1.1. Clique em **Buscar na API** para carregar os dados; a busca só começa depois desse clique.
 7. Explore as abas do painel. Na aba **Dados e qualidade**, use os botões de download para baixar `contratacoes.csv`, `itens.csv` e `resultados.csv`.
 
-Como o app é público, qualquer pessoa com o link pode visualizá-lo; o login não é uma restrição de acesso. Se o link direto abrir sem pedir login, isso é esperado.
+O app está configurado como **público e pesquisável**, sem lista de e-mails autorizados. No entanto, o Streamlit Community Cloud pode redirecionar visitantes sem sessão para a tela de login. Nesse caso, é necessário entrar em uma conta Streamlit; essa autenticação é exigida pela plataforma, não por uma lista de pessoas autorizadas pelo app.
 
 ### Para entrar na conta Streamlit
 
-Para administrar o app, acesse [Streamlit Community Cloud](https://share.streamlit.io/), escolha **Sign in** e entre com a conta vinculada à publicação. Fazer login não torna o app privado: qualquer pessoa com o link continua podendo acessá-lo.
+Para administrar o app, acesse [Streamlit Community Cloud](https://share.streamlit.io/) e entre com a conta vinculada à publicação. Fazer login não torna o app privado: o app continua configurado como público e pesquisável.
 
 ## 2. Baixar e executar no computador
 
