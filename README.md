@@ -1,22 +1,42 @@
 # Painel de contratações públicas
 
-Dashboard Streamlit para explorar contratações públicas do Compras.gov.br.
+Dashboard Streamlit para explorar contratações públicas do Compras.gov.br. O app é público e oferece duas formas de acesso.
 
-## Publicar no Streamlit Community Cloud
+## 1. Acessar pelo site
 
-1. Envie este repositório ao GitHub.
-2. Acesse [Streamlit Community Cloud](https://share.streamlit.io/) e entre com a conta GitHub que tem acesso ao repositório.
-3. Crie um app selecionando este repositório, a branch com as alterações e `app_dashboard.py` como arquivo principal.
-4. Antes de publicar, confirme nas opções de compartilhamento que o app ficará restrito às pessoas autorizadas. Não presuma que a privacidade do repositório garante a privacidade do app: a tela de publicação do GitHub pode identificar o app como público.
-5. Só depois de confirmar o acesso restrito, publique e use **Share** para convidar os analistas por e-mail. Eles precisarão entrar no Streamlit para acessar o painel.
+Abra o [Painel de contratações públicas](https://dashboard-contratacoes-fsqtqgopedf82ljwcdctha.streamlit.app/) no navegador. Como o app é público, qualquer pessoa com o link pode visualizar o painel sem entrar no Streamlit.
 
-Consulte a [documentação de compartilhamento](https://docs.streamlit.io/deploy/streamlit-community-cloud/share-your-app) e não publique se a privacidade necessária não estiver disponível.
+Para administrar o app, entre no [Streamlit Community Cloud](https://share.streamlit.io/) com a conta GitHub usada na publicação. O login permite gerenciar o app; não é necessário para visualizar este painel público.
 
-O `requirements.txt` na raiz contém as dependências instaladas durante a publicação. Ao abrir o app, escolha o período na barra lateral e clique em **Buscar na API** para carregar os dados.
+No painel, escolha o período na barra lateral e clique em **Buscar na API** para carregar os dados.
 
-## Executar localmente
+## 2. Baixar e executar no computador
+
+1. Abra o [repositório público no GitHub](https://github.com/bernardoces/dashboard-contratacoes-public).
+2. Clique em **Code** e depois em **Download ZIP**.
+3. Extraia o ZIP e abra um terminal na pasta extraída.
+4. Instale o Python 3.14 e execute os comandos correspondentes ao seu sistema operacional.
+
+### Windows (PowerShell)
 
 ```powershell
+py -3.14 -m venv .venv
+.\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 python -m streamlit run app_dashboard.py
 ```
+
+### macOS ou Linux
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m streamlit run app_dashboard.py
+```
+
+Depois de iniciar, abra o endereço local exibido no terminal (normalmente `http://localhost:8501`). O computador precisa de acesso à internet para consultar a API do Compras.gov.br.
+
+## Dependências
+
+As bibliotecas necessárias estão listadas em `requirements.txt` e são instaladas pelo comando `pip install -r requirements.txt`.
