@@ -4,17 +4,21 @@ Dashboard Streamlit para explorar contratações públicas do Compras.gov.br. O 
 
 ## 1. Acessar pelo site
 
-### Para visualizar o painel
+### Visualizar em uma janela anônima
 
-1. Abra o [Painel de contratações públicas](https://dashboard-contratacoes-fsqtqgopedf82ljwcdctha.streamlit.app/) em um navegador atualizado.
-2. O app é público: qualquer pessoa com o link pode visualizar sem criar conta ou entrar no Streamlit. Se você já estiver conectado, o painel abre da mesma forma.
-3. Na barra lateral **Filtros**, escolha o período de publicação. Você também pode informar uma UF (deixe em branco para incluir todas), códigos de modalidade separados por vírgula, o limite de compras e o tamanho das páginas consultadas na API.
-4. Se quiser, mantenha marcada a opção de validar uma amostra no endpoint 1.1. Clique em **Buscar na API** para carregar os dados; a busca só começa depois desse clique.
-5. Explore as abas do painel. Na aba **Dados e qualidade**, use os botões de download para baixar `contratacoes.csv`, `itens.csv` e `resultados.csv`.
+1. Abra uma janela anônima/privada no navegador. Nela, você começa sem estar conectado ao Streamlit.
+2. Acesse [Streamlit Community Cloud](https://share.streamlit.io/) e clique em **Sign in**. Entre com sua conta Streamlit usando o método de autenticação apresentado na tela.
+3. Depois do login, cole o [link direto do painel](https://dashboard-contratacoes-fsqtqgopedf82ljwcdctha.streamlit.app/) na barra de endereço e pressione **Enter**.
+4. Se o painel não aparecer na lista **My apps**, abra-o pelo link direto acima. Essa lista pode mostrar apenas apps que sua conta administra; isso não impede o acesso a este app público.
+5. Na barra lateral **Filtros**, escolha o período de publicação. Você também pode informar uma UF (deixe em branco para incluir todas), códigos de modalidade separados por vírgula, o limite de compras e o tamanho das páginas consultadas na API.
+6. Se quiser, mantenha marcada a opção de validar uma amostra no endpoint 1.1. Clique em **Buscar na API** para carregar os dados; a busca só começa depois desse clique.
+7. Explore as abas do painel. Na aba **Dados e qualidade**, use os botões de download para baixar `contratacoes.csv`, `itens.csv` e `resultados.csv`.
+
+Como o app é público, qualquer pessoa com o link pode visualizá-lo; o login não é uma restrição de acesso. Se o link direto abrir sem pedir login, isso é esperado.
 
 ### Para entrar na conta Streamlit
 
-Entrar não é necessário para visualizar este app público. Para administrar o app, acesse [Streamlit Community Cloud](https://share.streamlit.io/), escolha **Sign in** e entre com a conta GitHub conectada à publicação. Depois, abra o painel pela lista de apps ou pelo link acima. Fazer login não torna o app privado: qualquer pessoa com o link continua podendo acessá-lo.
+Para administrar o app, acesse [Streamlit Community Cloud](https://share.streamlit.io/), escolha **Sign in** e entre com a conta vinculada à publicação. Fazer login não torna o app privado: qualquer pessoa com o link continua podendo acessá-lo.
 
 ## 2. Baixar e executar no computador
 
